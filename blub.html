@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World | Meet Your Teacher</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card hero">
+            <h1>Hi, I'm Sir Rence!</h1>
+            <p>Your Computer Programming Teacher (´▽`ʃ♡ƪ) ✨</p>
+        </div>
+
+        <div class="card status" id="status-card">
+            <h3>Current Energy</h3>
+            <div id="avatar-container">
+                <div id="avatar">
+                    <div class="eyes">
+                        <div class="eye left tired" id="eye-l"></div>
+                        <div class="eye right tired" id="eye-r"></div>
+                    </div>
+                </div>
+                <div id="mug">
+                    <div class="handle"></div>
+                </div>
+            </div>
+            <div id="battery" style="font-size: 2.5rem; margin-top: 5px;">🪫</div>
+            <p id="status-text" style="font-size: 1rem; margin-top: 5px;">Low fuel... send coffee.</p>
+            <button class="coffee-btn" onclick="refuel()">Drink Coffee ☕</button>
+        </div>
+        
+        <div class="titleCard hobbyTitle">
+             <h1>Hobbies/Interest</h1>
+        </div>
+
+        <div class="card interest-card">
+            <img src="catgaeming.gif">
+            <h3>Gaming</h3>
+            <p>Probably lost in a cozy farm sim or RPG.</p>
+        </div>
+
+        <div class="card interest-card2 ">
+            <img src="moosicus.gif">
+            <h3>Music</h3>
+            <p>Lofi beats to code and grade assignments to.</p>
+        </div>
+
+        <div class="card interest-card3">
+            <img src="smayl.gif">
+            <h3>Random Shenanigans</h3>
+            <p>Building small, weird things for fun.</p>
+        </div>
+
+        <div class="card code-card">
+            <div class="code-header">profile.cs</div>
+            <div class="code-text">
+                <span class="keyword">class</span> <span style="color: #4EC9B0;">Teacher</span> {<br>
+                &nbsp;&nbsp;<span class="keyword">string</span> name = <span class="string">"[Your Name]"</span>;<br>
+                &nbsp;&nbsp;<span class="keyword">string[]</span> fuel = { <span class="string">"Coffee"</span>, <span class="string">"Code"</span>, <span class="string">"Chill"</span> };<br>
+                <br>
+                &nbsp;&nbsp;<span class="comment">// On Day 1...</span><br>
+                &nbsp;&nbsp;<span class="keyword">void</span> <span style="color: #DCDCAA;">Greet</span>() {<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;Console.WriteLine(<span class="string">"Expect bugs, but expect to fix 'em too."</span>);<br>
+                &nbsp;&nbsp;}<br>
+                }
+            </div>
+        </div>
+
+        <div class="card contact">
+            <p>Contacts</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
